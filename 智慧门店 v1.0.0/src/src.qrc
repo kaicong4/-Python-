@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="1">
+    <file>btn_list_switch_off.png</file>
+  </qresource>
+</RCC>
