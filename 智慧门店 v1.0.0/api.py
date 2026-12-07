@@ -45,10 +45,3 @@ def set_Onck(tok, ID, tag, kz):
     ON = json.dumps(kz)
     res = requests.post(url, json=ON)
     return res.json()
-
-
-if __name__ == '__main__':
-    print(get_tack("15655240593", "15655240591"))
-    print(zh("15655240593", "15655240591"))
-    print(get_pd_cgq("z_noise", get_tack("15655240593", "15655240591"), "924526"))
-    print(get_pd(get_tack("15655240593", "15655240591"), "924526"))
